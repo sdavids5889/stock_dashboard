@@ -1,6 +1,116 @@
 {
-  "updatedAt": "2026-12-04T06:17:45.551846+09:00",
+  "updatedAt": "2026-12-04T19:54:40.504760+09:00",
   "stocks": [
+    {
+      "symbol": "005930.KS",
+      "name": "SamsungElec",
+      "country": "KR",
+      "sector": "Technology",
+      "sectorLabel": "기술",
+      "marketCap": 1229451836784640,
+      "changePercent": -6.07,
+      "price": 188800.0,
+      "weight": "xlarge"
+    },
+    {
+      "symbol": "000660.KS",
+      "name": "SK hynix",
+      "country": "KR",
+      "sector": "Technology",
+      "sectorLabel": "기술",
+      "marketCap": 883582146969600,
+      "changePercent": -6.28,
+      "price": 1253000.0,
+      "weight": "xlarge"
+    },
+    {
+      "symbol": "373220.KS",
+      "name": "LG Energy Solution",
+      "country": "KR",
+      "sector": "Industrials",
+      "sectorLabel": "제조/기타",
+      "marketCap": 72656997056512,
+      "changePercent": -4.9,
+      "price": 310500.0,
+      "weight": "large"
+    },
+    {
+      "symbol": "005380.KS",
+      "name": "HyundaiMtr",
+      "country": "KR",
+      "sector": "Consumer Cyclical",
+      "sectorLabel": "자동차",
+      "marketCap": 70811830452224,
+      "changePercent": -3.75,
+      "price": 269500.0,
+      "weight": "large"
+    },
+    {
+      "symbol": "207940.KS",
+      "name": "SAMSUNG BIOLOGICS",
+      "country": "KR",
+      "sector": "Healthcare",
+      "sectorLabel": "바이오",
+      "marketCap": 63741508976640,
+      "changePercent": 0.46,
+      "price": 1314000.0,
+      "weight": "large"
+    },
+    {
+      "symbol": "105560.KS",
+      "name": "KBFinancialGroup",
+      "country": "KR",
+      "sector": "Financial Services",
+      "sectorLabel": "금융",
+      "marketCap": 51828913864704,
+      "changePercent": -0.8,
+      "price": 149300.0,
+      "weight": "large"
+    },
+    {
+      "symbol": "068270.KS",
+      "name": "Celltrion",
+      "country": "KR",
+      "sector": "Healthcare",
+      "sectorLabel": "바이오",
+      "marketCap": 49599448350720,
+      "changePercent": -0.46,
+      "price": 218000.0,
+      "weight": "medium"
+    },
+    {
+      "symbol": "055550.KS",
+      "name": "ShinhanGroup",
+      "country": "KR",
+      "sector": "Financial Services",
+      "sectorLabel": "금융",
+      "marketCap": 40365902004224,
+      "changePercent": -0.8,
+      "price": 87200.0,
+      "weight": "medium"
+    },
+    {
+      "symbol": "000270.KS",
+      "name": "KIA CORP.",
+      "country": "KR",
+      "sector": "Consumer Cyclical",
+      "sectorLabel": "자동차",
+      "marketCap": 38221048184832,
+      "changePercent": -1.11,
+      "price": 97900.0,
+      "weight": "medium"
+    },
+    {
+      "symbol": "035420.KS",
+      "name": "NAVER",
+      "country": "KR",
+      "sector": "Communication Services",
+      "sectorLabel": "기술",
+      "marketCap": 25375998476288,
+      "changePercent": -4.36,
+      "price": 162200.0,
+      "weight": "medium"
+    },
     {
       "symbol": "AAPL",
       "name": "Apple Inc.",
@@ -10,7 +120,7 @@
       "marketCap": 5040487530496,
       "changePercent": -1.17,
       "price": 346.85,
-      "weight": "xlarge"
+      "weight": "medium"
     },
     {
       "symbol": "NVDA",
@@ -21,7 +131,7 @@
       "marketCap": 3635813810176,
       "changePercent": -0.76,
       "price": 150.57,
-      "weight": "xlarge"
+      "weight": "medium"
     },
     {
       "symbol": "GOOGL",
@@ -32,7 +142,7 @@
       "marketCap": 3586282487808,
       "changePercent": 0.03,
       "price": 291.71,
-      "weight": "large"
+      "weight": "small"
     },
     {
       "symbol": "MSFT",
@@ -43,7 +153,7 @@
       "marketCap": 3468849577984,
       "changePercent": -1.98,
       "price": 467.11,
-      "weight": "large"
+      "weight": "small"
     },
     {
       "symbol": "AMZN",
@@ -54,7 +164,7 @@
       "marketCap": 2798223884288,
       "changePercent": -1.41,
       "price": 258.78,
-      "weight": "large"
+      "weight": "small"
     },
     {
       "symbol": "TSLA",
@@ -65,7 +175,7 @@
       "marketCap": 1678973468672,
       "changePercent": 0.04,
       "price": 424.76,
-      "weight": "large"
+      "weight": "small"
     },
     {
       "symbol": "META",
@@ -76,7 +186,7 @@
       "marketCap": 1604066869248,
       "changePercent": -2.91,
       "price": 627.51,
-      "weight": "medium"
+      "weight": "small"
     },
     {
       "symbol": "BRK-B",
@@ -87,7 +197,7 @@
       "marketCap": 1220451368960,
       "changePercent": -0.26,
       "price": 574.46,
-      "weight": "medium"
+      "weight": "small"
     },
     {
       "symbol": "JPM",
@@ -98,7 +208,7 @@
       "marketCap": 852211662848,
       "changePercent": -1.29,
       "price": 320.91,
-      "weight": "medium"
+      "weight": "small"
     },
     {
       "symbol": "V",
@@ -109,7 +219,7 @@
       "marketCap": 802909716480,
       "changePercent": -0.64,
       "price": 430.33,
-      "weight": "medium"
+      "weight": "small"
     }
   ]
 }
