@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T11:55:51.338758+09:00",
+  "updatedAt": "2026-12-07T11:58:20.558174+09:00",
   "stocks": [
     {
       "symbol": "005930.KS",
@@ -7,9 +7,9 @@
       "country": "KR",
       "sector": "Technology",
       "sectorLabel": "기술",
-      "marketCap": 1229451836784640,
-      "changePercent": -6.07,
-      "price": 188800.0,
+      "marketCap": 1213823256100864,
+      "changePercent": -1.27,
+      "price": 186400.0,
       "weight": "xlarge"
     },
     {
@@ -18,21 +18,10 @@
       "country": "KR",
       "sector": "Technology",
       "sectorLabel": "기술",
-      "marketCap": 883582146969600,
-      "changePercent": -6.28,
-      "price": 1253000.0,
+      "marketCap": 871594222157824,
+      "changePercent": -1.36,
+      "price": 1236000.0,
       "weight": "xlarge"
-    },
-    {
-      "symbol": "373220.KS",
-      "name": "LG Energy Solution",
-      "country": "KR",
-      "sector": "Industrials",
-      "sectorLabel": "제조/기타",
-      "marketCap": 72656997056512,
-      "changePercent": -4.9,
-      "price": 310500.0,
-      "weight": "large"
     },
     {
       "symbol": "005380.KS",
@@ -41,8 +30,19 @@
       "sector": "Consumer Cyclical",
       "sectorLabel": "자동차",
       "marketCap": 70811830452224,
-      "changePercent": -3.75,
+      "changePercent": 0.0,
       "price": 269500.0,
+      "weight": "large"
+    },
+    {
+      "symbol": "373220.KS",
+      "name": "LG Energy Solution",
+      "country": "KR",
+      "sector": "Industrials",
+      "sectorLabel": "제조/기타",
+      "marketCap": 70667999379456,
+      "changePercent": -2.74,
+      "price": 302000.0,
       "weight": "large"
     },
     {
@@ -51,9 +51,9 @@
       "country": "KR",
       "sector": "Healthcare",
       "sectorLabel": "바이오",
-      "marketCap": 63741508976640,
-      "changePercent": 0.46,
-      "price": 1314000.0,
+      "marketCap": 64469153611776,
+      "changePercent": 1.14,
+      "price": 1329000.0,
       "weight": "large"
     },
     {
@@ -62,9 +62,9 @@
       "country": "KR",
       "sector": "Financial Services",
       "sectorLabel": "금융",
-      "marketCap": 51828913864704,
-      "changePercent": -0.8,
-      "price": 149300.0,
+      "marketCap": 51933058433024,
+      "changePercent": 0.2,
+      "price": 149600.0,
       "weight": "large"
     },
     {
@@ -73,9 +73,9 @@
       "country": "KR",
       "sector": "Healthcare",
       "sectorLabel": "바이오",
-      "marketCap": 49599448350720,
+      "marketCap": 49371928330240,
       "changePercent": -0.46,
-      "price": 218000.0,
+      "price": 217000.0,
       "weight": "medium"
     },
     {
@@ -84,9 +84,9 @@
       "country": "KR",
       "sector": "Financial Services",
       "sectorLabel": "금융",
-      "marketCap": 40365902004224,
-      "changePercent": -0.8,
-      "price": 87200.0,
+      "marketCap": 41199142436864,
+      "changePercent": 2.06,
+      "price": 89000.0,
       "weight": "medium"
     },
     {
@@ -95,9 +95,9 @@
       "country": "KR",
       "sector": "Consumer Cyclical",
       "sectorLabel": "자동차",
-      "marketCap": 38221048184832,
-      "changePercent": -1.11,
-      "price": 97900.0,
+      "marketCap": 39197071114240,
+      "changePercent": 2.55,
+      "price": 100400.0,
       "weight": "medium"
     },
     {
@@ -106,9 +106,9 @@
       "country": "KR",
       "sector": "Communication Services",
       "sectorLabel": "기술",
-      "marketCap": 25375998476288,
-      "changePercent": -4.36,
-      "price": 162200.0,
+      "marketCap": 25407287984128,
+      "changePercent": 0.12,
+      "price": 162400.0,
       "weight": "medium"
     },
     {
