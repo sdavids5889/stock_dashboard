@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T18:24:09.371880+09:00",
+  "updatedAt": "2026-12-14T18:48:26.066072+09:00",
   "stocks": [
     {
       "symbol": "005930.KS",
@@ -7,9 +7,9 @@
       "country": "KR",
       "sector": "Technology",
       "sectorLabel": "기술",
-      "marketCap": 1145448047837184,
-      "changePercent": -5.89,
-      "price": 175900.0,
+      "marketCap": 1142843284389888,
+      "changePercent": -0.23,
+      "price": 175500.0,
       "weight": "xlarge"
     },
     {
@@ -18,9 +18,9 @@
       "country": "KR",
       "sector": "Technology",
       "sectorLabel": "기술",
-      "marketCap": 821526915973120,
-      "changePercent": -8.12,
-      "price": 1165000.0,
+      "marketCap": 839861393162240,
+      "changePercent": 2.23,
+      "price": 1191000.0,
       "weight": "xlarge"
     },
     {
@@ -29,20 +29,9 @@
       "country": "KR",
       "sector": "Industrials",
       "sectorLabel": "제조/기타",
-      "marketCap": 77219997155328,
-      "changePercent": -2.94,
-      "price": 330000.0,
-      "weight": "large"
-    },
-    {
-      "symbol": "005380.KS",
-      "name": "HyundaiMtr",
-      "country": "KR",
-      "sector": "Consumer Cyclical",
-      "sectorLabel": "자동차",
-      "marketCap": 71337334800384,
-      "changePercent": -2.34,
-      "price": 271500.0,
+      "marketCap": 80964000677888,
+      "changePercent": 4.85,
+      "price": 346000.0,
       "weight": "large"
     },
     {
@@ -51,20 +40,20 @@
       "country": "KR",
       "sector": "Healthcare",
       "sectorLabel": "바이오",
-      "marketCap": 70193275469824,
-      "changePercent": -0.89,
-      "price": 1447000.0,
+      "marketCap": 73734471811072,
+      "changePercent": 5.04,
+      "price": 1520000.0,
       "weight": "large"
     },
     {
-      "symbol": "105560.KS",
-      "name": "KBFinancialGroup",
+      "symbol": "005380.KS",
+      "name": "HyundaiMtr",
       "country": "KR",
-      "sector": "Financial Services",
-      "sectorLabel": "금융",
-      "marketCap": 49780751335424,
-      "changePercent": -6.4,
-      "price": 143400.0,
+      "sector": "Consumer Cyclical",
+      "sectorLabel": "자동차",
+      "marketCap": 71205960810496,
+      "changePercent": -0.18,
+      "price": 271000.0,
       "weight": "large"
     },
     {
@@ -73,9 +62,20 @@
       "country": "KR",
       "sector": "Healthcare",
       "sectorLabel": "바이오",
-      "marketCap": 49485686243328,
-      "changePercent": -1.36,
-      "price": 217500.0,
+      "marketCap": 51533370621952,
+      "changePercent": 4.14,
+      "price": 226500.0,
+      "weight": "large"
+    },
+    {
+      "symbol": "105560.KS",
+      "name": "KBFinancialGroup",
+      "country": "KR",
+      "sector": "Financial Services",
+      "sectorLabel": "금융",
+      "marketCap": 50093185040384,
+      "changePercent": 0.63,
+      "price": 144300.0,
       "weight": "medium"
     },
     {
@@ -84,9 +84,9 @@
       "country": "KR",
       "sector": "Financial Services",
       "sectorLabel": "금융",
-      "marketCap": 39486369038336,
-      "changePercent": -6.78,
-      "price": 85300.0,
+      "marketCap": 40041862660096,
+      "changePercent": 1.41,
+      "price": 86500.0,
       "weight": "medium"
     },
     {
@@ -95,9 +95,9 @@
       "country": "KR",
       "sector": "Consumer Cyclical",
       "sectorLabel": "자동차",
-      "marketCap": 38025845276672,
-      "changePercent": -0.81,
-      "price": 97400.0,
+      "marketCap": 38806665297920,
+      "changePercent": 2.05,
+      "price": 99400.0,
       "weight": "medium"
     },
     {
@@ -106,9 +106,9 @@
       "country": "KR",
       "sector": "Communication Services",
       "sectorLabel": "기술",
-      "marketCap": 24875362156544,
-      "changePercent": -3.34,
-      "price": 159000.0,
+      "marketCap": 24969230680064,
+      "changePercent": 0.38,
+      "price": 159600.0,
       "weight": "medium"
     },
     {
