@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T18:41:30.760008+09:00",
+  "updatedAt": "2026-12-17T11:00:34.736720+09:00",
   "stocks": [
     {
       "symbol": "005930.KS",
@@ -7,9 +7,9 @@
       "country": "KR",
       "sector": "Technology",
       "sectorLabel": "기술",
-      "marketCap": 1133075320799232,
-      "changePercent": 1.34,
-      "price": 174000.0,
+      "marketCap": 1157169416241152,
+      "changePercent": 2.13,
+      "price": 177700.0,
       "weight": "xlarge"
     },
     {
@@ -18,9 +18,9 @@
       "country": "KR",
       "sector": "Technology",
       "sectorLabel": "기술",
-      "marketCap": 829283828236288,
-      "changePercent": 1.82,
-      "price": 1176000.0,
+      "marketCap": 862426950008832,
+      "changePercent": 4.0,
+      "price": 1223000.0,
       "weight": "xlarge"
     },
     {
@@ -29,9 +29,9 @@
       "country": "KR",
       "sector": "Industrials",
       "sectorLabel": "제조/기타",
-      "marketCap": 84122999455744,
-      "changePercent": 3.16,
-      "price": 359500.0,
+      "marketCap": 84941996032000,
+      "changePercent": 0.97,
+      "price": 363000.0,
       "weight": "large"
     },
     {
@@ -40,9 +40,9 @@
       "country": "KR",
       "sector": "Consumer Cyclical",
       "sectorLabel": "자동차",
-      "marketCap": 69892199940096,
-      "changePercent": -1.12,
-      "price": 266000.0,
+      "marketCap": 69366691397632,
+      "changePercent": -0.75,
+      "price": 264000.0,
       "weight": "large"
     },
     {
@@ -51,9 +51,9 @@
       "country": "KR",
       "sector": "Healthcare",
       "sectorLabel": "바이오",
-      "marketCap": 67913327312896,
-      "changePercent": -1.75,
-      "price": 1400000.0,
+      "marketCap": 68495442182144,
+      "changePercent": 0.86,
+      "price": 1412000.0,
       "weight": "large"
     },
     {
@@ -62,9 +62,9 @@
       "country": "KR",
       "sector": "Healthcare",
       "sectorLabel": "바이오",
-      "marketCap": 48348086140928,
-      "changePercent": -1.16,
-      "price": 212500.0,
+      "marketCap": 48461844054016,
+      "changePercent": 0.24,
+      "price": 213000.0,
       "weight": "large"
     },
     {
@@ -73,20 +73,9 @@
       "country": "KR",
       "sector": "Financial Services",
       "sectorLabel": "금융",
-      "marketCap": 47107725590528,
-      "changePercent": 1.27,
-      "price": 135700.0,
-      "weight": "medium"
-    },
-    {
-      "symbol": "000270.KS",
-      "name": "KIA CORP.",
-      "country": "KR",
-      "sector": "Consumer Cyclical",
-      "sectorLabel": "자동차",
-      "marketCap": 37518313521152,
-      "changePercent": -2.83,
-      "price": 96100.0,
+      "marketCap": 47420159295488,
+      "changePercent": 0.66,
+      "price": 136600.0,
       "weight": "medium"
     },
     {
@@ -95,9 +84,20 @@
       "country": "KR",
       "sector": "Financial Services",
       "sectorLabel": "금융",
-      "marketCap": 37495848828928,
-      "changePercent": 1.12,
-      "price": 81000.0,
+      "marketCap": 37634722234368,
+      "changePercent": 0.37,
+      "price": 81300.0,
+      "weight": "medium"
+    },
+    {
+      "symbol": "000270.KS",
+      "name": "KIA CORP.",
+      "country": "KR",
+      "sector": "Consumer Cyclical",
+      "sectorLabel": "자동차",
+      "marketCap": 36893660020736,
+      "changePercent": -1.66,
+      "price": 94500.0,
       "weight": "medium"
     },
     {
@@ -106,9 +106,9 @@
       "country": "KR",
       "sector": "Communication Services",
       "sectorLabel": "기술",
-      "marketCap": 23107490283520,
-      "changePercent": -5.26,
-      "price": 147700.0,
+      "marketCap": 22982330155008,
+      "changePercent": -0.54,
+      "price": 146900.0,
       "weight": "medium"
     },
     {
@@ -117,7 +117,7 @@
       "country": "US",
       "sector": "Technology",
       "sectorLabel": "기술",
-      "marketCap": 4761905528832,
+      "marketCap": 4745774759936,
       "changePercent": NaN,
       "price": NaN,
       "weight": "medium"
@@ -128,7 +128,7 @@
       "country": "US",
       "sector": "Communication Services",
       "sectorLabel": "기술",
-      "marketCap": 3228035448832,
+      "marketCap": 3270203932672,
       "changePercent": NaN,
       "price": NaN,
       "weight": "medium"
@@ -139,7 +139,7 @@
       "country": "US",
       "sector": "Technology",
       "sectorLabel": "기술",
-      "marketCap": 3135933251584,
+      "marketCap": 3136007700480,
       "changePercent": NaN,
       "price": NaN,
       "weight": "small"
@@ -150,7 +150,7 @@
       "country": "US",
       "sector": "Technology",
       "sectorLabel": "기술",
-      "marketCap": 2861280002048,
+      "marketCap": 2958719975424,
       "changePercent": NaN,
       "price": NaN,
       "weight": "small"
@@ -161,7 +161,7 @@
       "country": "US",
       "sector": "Consumer Cyclical",
       "sectorLabel": "자동차",
-      "marketCap": 2712691802112,
+      "marketCap": 2706420269056,
       "changePercent": NaN,
       "price": NaN,
       "weight": "small"
@@ -172,7 +172,7 @@
       "country": "US",
       "sector": "Communication Services",
       "sectorLabel": "기술",
-      "marketCap": 1681290821632,
+      "marketCap": 1732901339136,
       "changePercent": NaN,
       "price": NaN,
       "weight": "small"
@@ -183,7 +183,7 @@
       "country": "US",
       "sector": "Consumer Cyclical",
       "sectorLabel": "자동차",
-      "marketCap": 1447420887040,
+      "marketCap": 1437064757248,
       "changePercent": NaN,
       "price": NaN,
       "weight": "small"
@@ -194,7 +194,7 @@
       "country": "US",
       "sector": "Financial Services",
       "sectorLabel": "금융",
-      "marketCap": 1177514803200,
+      "marketCap": 1185842855936,
       "changePercent": NaN,
       "price": NaN,
       "weight": "small"
@@ -205,7 +205,7 @@
       "country": "US",
       "sector": "Financial Services",
       "sectorLabel": "금융",
-      "marketCap": 777524609024,
+      "marketCap": 781066764288,
       "changePercent": NaN,
       "price": NaN,
       "weight": "small"
@@ -216,7 +216,7 @@
       "country": "US",
       "sector": "Financial Services",
       "sectorLabel": "금융",
-      "marketCap": 771215589376,
+      "marketCap": 775464615936,
       "changePercent": NaN,
       "price": NaN,
       "weight": "small"
