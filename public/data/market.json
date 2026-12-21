@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T09:21:54.172209+09:00",
+  "updatedAt": "2026-12-21T09:53:02.836645+09:00",
   "stocks": [
     {
       "symbol": "005930.KS",
@@ -7,9 +7,9 @@
       "country": "KR",
       "sector": "Technology",
       "sectorLabel": "기술",
-      "marketCap": 1159774313906176,
-      "changePercent": -0.5,
-      "price": 178100.0,
+      "marketCap": 1166937379831808,
+      "changePercent": 0.62,
+      "price": 179200.0,
       "weight": "xlarge"
     },
     {
@@ -18,9 +18,9 @@
       "country": "KR",
       "sector": "Technology",
       "sectorLabel": "기술",
-      "marketCap": 863837309894656,
-      "changePercent": 0.08,
-      "price": 1225000.0,
+      "marketCap": 862426950008832,
+      "changePercent": -0.16,
+      "price": 1223000.0,
       "weight": "xlarge"
     },
     {
@@ -29,9 +29,9 @@
       "country": "KR",
       "sector": "Industrials",
       "sectorLabel": "제조/기타",
-      "marketCap": 82484997914624,
-      "changePercent": -1.67,
-      "price": 352500.0,
+      "marketCap": 83538003099648,
+      "changePercent": 1.28,
+      "price": 357000.0,
       "weight": "large"
     },
     {
@@ -40,9 +40,9 @@
       "country": "KR",
       "sector": "Consumer Cyclical",
       "sectorLabel": "자동차",
-      "marketCap": 71600091168768,
-      "changePercent": 2.83,
-      "price": 272500.0,
+      "marketCap": 76855143038976,
+      "changePercent": 7.34,
+      "price": 292500.0,
       "weight": "large"
     },
     {
@@ -51,20 +51,9 @@
       "country": "KR",
       "sector": "Healthcare",
       "sectorLabel": "바이오",
-      "marketCap": 66797608894464,
-      "changePercent": -1.99,
-      "price": 1377000.0,
-      "weight": "large"
-    },
-    {
-      "symbol": "068270.KS",
-      "name": "Celltrion",
-      "country": "KR",
-      "sector": "Healthcare",
-      "sectorLabel": "바이오",
-      "marketCap": 48120566120448,
-      "changePercent": -0.94,
-      "price": 211500.0,
+      "marketCap": 66652079128576,
+      "changePercent": -0.22,
+      "price": 1374000.0,
       "weight": "large"
     },
     {
@@ -73,20 +62,20 @@
       "country": "KR",
       "sector": "Financial Services",
       "sectorLabel": "금융",
-      "marketCap": 47732588806144,
-      "changePercent": 0.15,
-      "price": 137500.0,
-      "weight": "medium"
+      "marketCap": 48357452021760,
+      "changePercent": 1.31,
+      "price": 139300.0,
+      "weight": "large"
     },
     {
-      "symbol": "055550.KS",
-      "name": "ShinhanGroup",
+      "symbol": "068270.KS",
+      "name": "Celltrion",
       "country": "KR",
-      "sector": "Financial Services",
-      "sectorLabel": "금융",
-      "marketCap": 38236508389376,
-      "changePercent": 0.73,
-      "price": 82600.0,
+      "sector": "Healthcare",
+      "sectorLabel": "바이오",
+      "marketCap": 47551763972096,
+      "changePercent": -1.18,
+      "price": 209000.0,
       "weight": "medium"
     },
     {
@@ -95,9 +84,20 @@
       "country": "KR",
       "sector": "Consumer Cyclical",
       "sectorLabel": "자동차",
-      "marketCap": 37596394684416,
-      "changePercent": 1.16,
-      "price": 96300.0,
+      "marketCap": 39353237635072,
+      "changePercent": 4.67,
+      "price": 100800.0,
+      "weight": "medium"
+    },
+    {
+      "symbol": "055550.KS",
+      "name": "ShinhanGroup",
+      "country": "KR",
+      "sector": "Financial Services",
+      "sectorLabel": "금융",
+      "marketCap": 38745709477888,
+      "changePercent": 1.33,
+      "price": 83700.0,
       "weight": "medium"
     },
     {
@@ -106,9 +106,9 @@
       "country": "KR",
       "sector": "Communication Services",
       "sectorLabel": "기술",
-      "marketCap": 23608126603264,
-      "changePercent": 1.14,
-      "price": 150900.0,
+      "marketCap": 24265210462208,
+      "changePercent": 2.78,
+      "price": 155100.0,
       "weight": "medium"
     },
     {
