@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T11:06:18.099190+09:00",
+  "updatedAt": "2027-01-01T11:22:00.278001+09:00",
   "stocks": [
     {
       "symbol": "005930.KS",
@@ -117,7 +117,7 @@
       "country": "US",
       "sector": "Technology",
       "sectorLabel": "기술",
-      "marketCap": 4940651560960,
+      "marketCap": 4902140510208,
       "changePercent": NaN,
       "price": NaN,
       "weight": "medium"
@@ -128,7 +128,7 @@
       "country": "US",
       "sector": "Communication Services",
       "sectorLabel": "기술",
-      "marketCap": 3467522342912,
+      "marketCap": 3457687486464,
       "changePercent": NaN,
       "price": NaN,
       "weight": "medium"
@@ -139,7 +139,7 @@
       "country": "US",
       "sector": "Technology",
       "sectorLabel": "기술",
-      "marketCap": 3432164360192,
+      "marketCap": 3396072898560,
       "changePercent": NaN,
       "price": NaN,
       "weight": "small"
@@ -150,7 +150,7 @@
       "country": "US",
       "sector": "Technology",
       "sectorLabel": "기술",
-      "marketCap": 3280079945728,
+      "marketCap": 3236400201728,
       "changePercent": NaN,
       "price": NaN,
       "weight": "small"
@@ -161,7 +161,7 @@
       "country": "US",
       "sector": "Consumer Cyclical",
       "sectorLabel": "자동차",
-      "marketCap": 2939443478528,
+      "marketCap": 2919763279872,
       "changePercent": NaN,
       "price": NaN,
       "weight": "small"
@@ -172,7 +172,7 @@
       "country": "US",
       "sector": "Communication Services",
       "sectorLabel": "기술",
-      "marketCap": 1802635706368,
+      "marketCap": 1797369888768,
       "changePercent": NaN,
       "price": NaN,
       "weight": "small"
@@ -183,7 +183,7 @@
       "country": "US",
       "sector": "Consumer Cyclical",
       "sectorLabel": "자동차",
-      "marketCap": 1531851833344,
+      "marketCap": 1541536088064,
       "changePercent": NaN,
       "price": NaN,
       "weight": "small"
@@ -194,18 +194,7 @@
       "country": "US",
       "sector": "Financial Services",
       "sectorLabel": "금융",
-      "marketCap": 1256355659776,
-      "changePercent": NaN,
-      "price": NaN,
-      "weight": "small"
-    },
-    {
-      "symbol": "V",
-      "name": "Visa Inc.",
-      "country": "US",
-      "sector": "Financial Services",
-      "sectorLabel": "금융",
-      "marketCap": 826089537536,
+      "marketCap": 1247114035200,
       "changePercent": NaN,
       "price": NaN,
       "weight": "small"
@@ -216,7 +205,18 @@
       "country": "US",
       "sector": "Financial Services",
       "sectorLabel": "금융",
-      "marketCap": 818512003072,
+      "marketCap": 810731044864,
+      "changePercent": NaN,
+      "price": NaN,
+      "weight": "small"
+    },
+    {
+      "symbol": "V",
+      "name": "Visa Inc.",
+      "country": "US",
+      "sector": "Financial Services",
+      "sectorLabel": "금융",
+      "marketCap": 809553231872,
       "changePercent": NaN,
       "price": NaN,
       "weight": "small"
